@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://file.garden/ay--j4PE-nGmAlZG/HaJ3-30aEAAq7FJ.jpg" width="350">
+<sub> ♡ </sub>
 <br>
 
 <div align="center">
